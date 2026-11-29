@@ -6,7 +6,7 @@
 ![Organizer](https://img.shields.io/badge/Challenge_by-EPICODE-darkred)
 
 **Team:** Team 1  
-**Componenti gruppo:** *(Inserisci qui i nomi dei membri del team)*  
+**Componenti gruppo:** *()*  
 **Data:** 26 Novembre 2026  
 **Organizzatore Challenge:** [EPICODE](https://www.epicode.com)
 📄 **[Scarica il report completo in formato PDF](docs/Hackathon_2026_NSE_git.pdf)**
